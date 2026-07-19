@@ -1,0 +1,2 @@
+Summarize the following research paper Chapters extract in 150 words or less. Focus only on the main contribution, methodology, and key findings.Do not include any information, numbers, or claims that are not explicitly present in the text below. 
+   [Attached the 3 chapters from the pdf (Abstract, Introduction, Conclusions)]
